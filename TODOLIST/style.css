@@ -1,0 +1,126 @@
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+    font-family:"Segoe UI", Tahoma, Geneva, Verdana, sans-serif
+}
+
+body{
+  background:#f7f9fc;
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;
+  min-height:100vh;
+  padding:40px 10px;
+}
+
+.container{
+  background:#ffffff;
+  padding:22px;
+  border-radius:12px;
+  width:550px;
+  box-shadow:0 6px 18px rgba(16,24,40,0.08);
+}
+
+h1{
+  text-align:center;
+  margin-bottom:16px;
+  color:#333;
+  font-size:20px;
+}
+
+.task-input {
+  display: flex;
+  gap: 8px;            
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.task-input input[type="text"] {
+  padding: 15px 0px;
+  border: 1px solid #d6dbe6;
+  border-radius: 8px;
+  flex: 1.2;
+}
+
+.task-input select,
+.task-input input[type="datetime-local"] {
+  padding: 15px;
+  border: 1px solid #d6dbe6;
+  border-radius: 8px;
+  flex: 0.9;
+}
+
+#addBtn {
+  padding: 12px;
+  height: 100%;          
+  flex-shrink: 0;        
+  border: none;
+  background: #6c63ff;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#addBtn:hover { opacity: 0.95; }
+
+#taskList{list-style:none;
+    margin-top:6px;
+    max-height:60vh;
+    overflow:auto;
+    padding-right:6px
+}
+
+.task{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:10px;
+  margin-bottom:10px;
+  border-radius:8px;
+  border:1px solid #eef2ff;
+  background:#fbfbff;
+}
+
+.task.work{ background:#fff5f5; border-color: #ffecec; }
+.task.study{ background:#f0fbff; border-color: #e6f8ff; }
+.task.personal{ background:#f6fff0; border-color: #ecffea; }
+
+.task .task-text{ 
+    flex:1; 
+    font-size:14px; 
+    color:#222; }
+.task .task-text.completed{ text-decoration:line-through;
+     color:#808080; 
+    }
+
+.deadline{
+  font-size:12px;
+  margin-left:6px;
+  white-space:nowrap;
+}
+
+.deadline.overdue{ color:#d63447; font-weight:600; }
+
+button.delete{
+  background:#ff4d4d;
+  color:white;
+  border:none;
+  padding:6px 8px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+button.done{
+  background:#16a34a;
+  color:white;
+  border:none;
+  padding:6px 8px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.task.overdue-li{
+  box-shadow: 0 0 0 3px rgba(214,52,71,0.06);
+  border-left: 4px solid #d63447;
+}
